@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "486f7aa61d7c4183",
+    "type": "split",
+    "children": [
+      {
+        "id": "8123178d7239ac0f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d1e0fd811db69e16",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "786c23ff409c95c0",
+    "type": "split",
+    "children": [
+      {
+        "id": "f3dd529ac77ceeeb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4c749ae0178860de",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5d9652c72a249f2a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5f4d504c3b5ebf8a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0a43916892c3149b",
+    "type": "split",
+    "children": [
+      {
+        "id": "4eab2d5db0f57de4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7e62e6b7ad821cf7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "95d0aea28ecfdbdb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "defa5e3be0477b72",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6aeb67de735b4d6e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b9964d42fae3c31b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d1e0fd811db69e16",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "00 Inbox/README.md",
+    "Home.md",
+    "4 Archives/README.md",
+    "3 Resources/Video Notes/The Insulin & Glucose Doctor — Dr Benjamin Bikman.md",
+    "3 Resources/Video Notes/Ultimate Guide to Blood Sugar, Insulin Resistance & Metabolic Health — Dr Robert Lustig.md",
+    "2 Areas/Metabolic Health.md",
+    "1 Projects/README.md",
+    "_templates/Video Note Template.md",
+    "3 Resources/People/Dr Benjamin Bikman.md",
+    "3 Resources/Concepts/Expensive Tissue Hypothesis.md",
+    "3 Resources/Concepts/Physiological Insulin Resistance.md",
+    "3 Resources/Concepts/Artificial Sweeteners & Insulin.md",
+    "3 Resources/Concepts/Liposuction & Fat Cells.md",
+    "3 Resources/Concepts/Environmental Toxins & Insulin Resistance.md",
+    "3 Resources/Concepts/Carbohydrate Addiction.md",
+    "3 Resources/Concepts/PCOS & Insulin Resistance.md",
+    "3 Resources/Concepts/Autophagy & Longevity.md",
+    "3 Resources/Concepts/Salt & Insulin Resistance.md",
+    "3 Resources/Concepts/Muscle, Strength & Insulin Sensitivity.md",
+    "3 Resources/Concepts/The Caloric Model & Metabolic Rate.md",
+    "3 Resources/Concepts/Measuring Insulin Resistance.md",
+    "3 Resources/Concepts/Dietary Fats.md",
+    "3 Resources/Concepts/Alzheimer's & Brain Insulin Resistance.md",
+    "3 Resources/Concepts/The Four Pillars of Low Insulin.md",
+    "3 Resources/Concepts/GLP-1 & Weight-Loss Drugs.md"
+  ]
+}
