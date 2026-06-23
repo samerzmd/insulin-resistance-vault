@@ -150,12 +150,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Untitled.canvas",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Untitled"
             }
           }
         ]
@@ -176,7 +177,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "d1e0fd811db69e16",
+  "active": "4c749ae0178860de",
   "lastOpenFiles": [
     "Untitled.canvas",
     "00 Inbox/README.md",
